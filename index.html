@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronak Soni | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">RONAK</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay">
+        <div class="menu-panel">
+            <div class="menu-heading">
+                <div>
+                    <p class="section-label">CONNECT</p>
+                    <h2>Let's stay connected.</h2>
+                </div>
+                <button class="close-menu" id="closeMenu" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <a class="social-item" href="https://github.com/ronaksoni14" target="_blank" rel="noopener noreferrer">
+                <span class="social-icon">GH</span>
+                <span>
+                    <strong>GitHub</strong>
+                    <small>View my projects</small>
+                </span>
+                <span class="external-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <a class="social-item" href="https://www.linkedin.com/in/ronak-soni-2a1344442/" target="_blank" rel="noopener noreferrer">
+                <span class="social-icon linkedin-icon">in</span>
+                <span>
+                    <strong>LinkedIn</strong>
+                    <small>Let's connect</small>
+                </span>
+                <span class="external-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+
+            <button class="download-menu" id="menuDownloadBtn">
+                <span class="download-icon"><i class="fa-solid fa-arrow-down"></i></span>
+                <span>
+                    <strong>Download CV</strong>
+                    <small>Get my latest resume</small>
+                </span>
+                <span><i class="fa-solid fa-arrow-down"></i></span>
+            </button>
+        </div>
+    </div>
+
+    <main>
+
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <p class="section-label">HELLO, I'M</p>
+                <h1>Ronak Soni</h1>
+                <h2>Full Stack Developer</h2>
+                <p>
+                    I am a BCA student and aspiring web developer.
+                    I enjoy building websites and learning new technologies.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Explore Projects</a>
+                    <button class="btn btn-outline" id="downloadBtn">Download CV</button>
+                </div>
+
+                <p id="dateTime" class="date-time"></p>
+            </div>
+
+            <div class="hero-image">
+                <img src="WhatsApp Image 2026-10-08 at 12.03.41 PM.jpeg" alt="Ronak Soni">
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <p class="section-label">DISCOVER MY STORY</p>
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+                <div>
+                    <h3>I'm Ronak Soni</h3>
+                    <p>
+                        I am currently pursuing BCA from SSG Pareek College.
+                        I have an interest in web development and programming.
+                        I enjoy creating practical projects and improving my
+                        technical knowledge.
+                    </p>
+                    <button class="btn" id="aboutBtn">Know More</button>
+                </div>
+
+                <div class="counter-grid">
+                    <div class="counter-card">
+                        <h3><span class="counter" data-target="4">0</span>+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="counter-card">
+                        <h3><span class="counter" data-target="9">0</span>+</h3>
+                        <p>Technologies</p>
+                    </div>
+                    <div class="counter-card">
+                        <h3><span class="counter" data-target="2027">0</span></h3>
+                        <p>Graduation Year</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills" id="skills">
+            <p class="section-label">MY EXPERTISE</p>
+            <h2 class="section-title">Skills & Technologies</h2>
+
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="frontend">Frontend</button>
+                <button class="tab-btn" data-tab="programming">Programming</button>
+                <button class="tab-btn" data-tab="tools">Tools</button>
+            </div>
+
+            <div class="tab-content active" id="frontend">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Bootstrap</div>
+                <div class="skill-card">React</div>
+                <div class="skill-card">Tailwind CSS</div>
+            </div>
+
+            <div class="tab-content" id="programming">
+                <div class="skill-card">Python</div>
+                <div class="skill-card">C</div>
+                <div class="skill-card">C++</div>
+            </div>
+
+            <div class="tab-content" id="tools">
+                <div class="skill-card">Git</div>
+                <div class="skill-card">GitHub</div>
+                <div class="skill-card">VS Code</div>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2 class="section-title">Featured Projects</h2>
+
+            <div class="slider-container">
+                <div class="project-track" id="projectTrack">
+
+                    <div class="project-card">
+                        <span class="project-number">01</span>
+                        <h3>World Explorer</h3>
+                        <p>Explore countries, flags, regions and country information with search and favorites.</p>
+                        <p class="project-tech">HTML · JavaScript · Tailwind CSS · API</p>
+                        <a href="" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+
+                    <div class="project-card">
+                        <span class="project-number">02</span>
+                        <h3>Landing Page</h3>
+                        <p>A website landing page created using frontend technologies.</p>
+                        <p class="project-tech">HTML · CSS · JavaScript</p>
+                    </div>
+
+                    <div class="project-card">
+                        <span class="project-number">03</span>
+                        <h3>Facebook Clone</h3>
+                        <p>A social media interface inspired by Facebook.</p>
+                        <p class="project-tech">HTML · CSS · JavaScript</p>
+                    </div>
+
+                    <div class="project-card">
+                        <span class="project-number">04</span>
+                        <h3>Mini Games</h3>
+                        <p>Rock Paper Scissors and Number Guessing games.</p>
+                        <p class="project-tech">HTML · CSS · JavaScript</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button id="prevBtn" aria-label="Previous project"><i class="fa-solid fa-arrow-left"></i></button>
+                <button id="nextBtn" aria-label="Next project"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <section class="section experience" id="experience">
+            <p class="section-label">MY JOURNEY</p>
+            <h2 class="section-title">Experience & Education</h2>
+
+            <div class="timeline">
+                <div class="timeline-card">
+                    <span>2023</span>
+                    <h3>CodeDesk Training</h3>
+                    <p>Web Designing and Python Training</p>
+                </div>
+
+                <div class="timeline-card">
+                    <span>2023 - 2027</span>
+                    <h3>Bachelor of Computer Applications</h3>
+                    <p>SSG Pareek College</p>
+                </div>
+
+                <div class="timeline-card">
+                    <span>2022 - 2023</span>
+                    <h3>12th Standard</h3>
+                    <p>Shri Bhawani Niketan Public School</p>
+                </div>
+
+                <div class="timeline-card">
+                    <span>2020 - 2021</span>
+                    <h3>10th Standard</h3>
+                    <p>Shri Bhawani Niketan Public School</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonials">
+            <p class="section-label">MY APPROACH</p>
+            <h2 class="section-title">What I Focus On</h2>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <span>01</span>
+                    <h3>Creative Development</h3>
+                    <p>I enjoy building clean and responsive website interfaces.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span>02</span>
+                    <h3>Problem Solving</h3>
+                    <p>I practice programming and work on improving my problem-solving skills.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span>03</span>
+                    <h3>Continuous Learning</h3>
+                    <p>I keep learning new technologies through practice and projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq">
+            <p class="section-label">HAVE QUESTIONS?</p>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">Who are you? <span>+</span></button>
+                <div class="faq-answer">
+                    I am Ronak Soni, a BCA student and aspiring Full Stack Developer.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Which technologies do you know? <span>+</span></button>
+                <div class="faq-answer">
+                    My skills include HTML, CSS, JavaScript, Bootstrap, React, Tailwind CSS and Python.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">What projects have you created? <span>+</span></button>
+                <div class="faq-answer">
+                    I have worked on World Explorer, Landing Page, Facebook Clone and Mini Games.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">How can I contact you? <span>+</span></button>
+                <div class="faq-answer">
+                    You can contact me through my email or LinkedIn profile.
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2 class="section-title">Let's Connect</h2>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Email: sonironak996@gmail.com</p>
+                    <a href="https://github.com/ronaksoni14" target="_blank" rel="noopener noreferrer">GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://www.linkedin.com/in/ronak-soni-2a1344442/" target="_blank" rel="noopener noreferrer">LinkedIn Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <form id="contactForm">
+                    <input type="text" id="name" placeholder="Your Name">
+                    <input type="email" id="email" placeholder="Your Email">
+                    <textarea id="message" placeholder="Your Message"></textarea>
+                    <p id="formError"></p>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h3>Ronak Soni</h3>
+        <p>Full Stack Developer</p>
+        <p>© 2026 Ronak Soni. All Rights Reserved.</p>
+    </footer>
+
+    <div class="modal" id="aboutModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <p class="section-label">ABOUT RONAK</p>
+            <h2>More About Me</h2>
+            <p>
+                I am pursuing BCA from SSG Pareek College.
+                I enjoy web development, programming and creating
+                practical projects. I am continuously working to
+                improve my technical skills.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
